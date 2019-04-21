@@ -6,3 +6,5 @@
 /.DS_Store
 *.iml
 /bin
+config.bat
+node_modules
