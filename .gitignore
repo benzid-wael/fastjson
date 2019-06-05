@@ -7,3 +7,5 @@
 *.iml
 
 /bin/
+config.bat
+node_modules
